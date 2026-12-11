@@ -6,7 +6,7 @@
 [About](https://pablo.pablos-streaming.duckdns.org/about) ·
 [LinkedIn](https://www.linkedin.com/in/pab-dom-bal/) ·
 [Contact](https://pablo.pablos-streaming.duckdns.org/contact) ·
-[FSM on Hackage](https://hackage.haskell.org/package/FSM)
+[Open source](https://hackage.haskell.org/package/FSM)
 
 I build the part of an AI system that keeps working after the demo: pipelines on Azure
 (Databricks, Snowflake, PySpark), LLM features with evaluation in front of them, and — because
@@ -19,9 +19,9 @@ Six years of it, across retail, telecoms and consulting.
 
 | Repository | What it is | Stack |
 | --- | --- | --- |
+| **[homelab](https://github.com/Pablo-Dominguez/homelab)** | The self-hosted stack this website runs on: a single Linux host, two dozen containerised services behind one Traefik edge, CrowdSec in front, AdGuard DNS for the house, remote access over an encrypted tunnel, and a Beancount/Fava ledger for the money. | `Docker` `Shell` |
 | **[GenTT](https://github.com/Pablo-Dominguez/GenTT)** | University course timetabling on the ITC2019 instances: parser and ETL, a MILP baseline (1,239 classes, 4.6·10⁸ binaries) together with the analysis of why it fails, and the full design of the genetic algorithm meant to replace it — pseudocode plus a typed code draft. | `Python` `Jupyter` |
 | **[farms-logistics](https://github.com/Pablo-Dominguez/farms-logistics)** | Farm-to-biomethane supply-chain design. One mixed-integer program decides where drying and biomethane plants open and how slurry, dried product, methane and fertiliser travel through the network. An open-solver re-release of my doctoral research code — HiGHS/CBC instead of Gurobi, reproducible instances, a benchmark CLI and three executed notebooks. | `Python` `PuLP` |
-| **[homelab](https://github.com/Pablo-Dominguez/homelab)** | The self-hosted stack this website runs on: a single Linux host, two dozen containerised services behind one Traefik edge, CrowdSec in front, AdGuard DNS for the house, remote access over an encrypted tunnel, and a Beancount/Fava ledger for the money. | `Docker` `Shell` |
 | **[my-stack-fsm-package](https://github.com/Pablo-Dominguez/my-stack-fsm-package)** | CTL model checking over finite state machines — the practical part of a dissertation on model checking. States and inputs as a transition matrix, atomic propositions as labels, formulas answered for every state at once by the classical backward fixpoint. Published on [Hackage](https://hackage.haskell.org/package/FSM) as `FSM`. | `Haskell` |
 
 [![CI](https://github.com/Pablo-Dominguez/GenTT/actions/workflows/ci.yml/badge.svg)](https://github.com/Pablo-Dominguez/GenTT/actions/workflows/ci.yml)
