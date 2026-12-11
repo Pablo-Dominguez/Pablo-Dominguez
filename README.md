@@ -2,9 +2,8 @@
 
 **AI & data engineer with a mathematician's background.** Granada, Spain.
 
-[Website](https://pablo.pablos-streaming.duckdns.org) ·
-[About](https://pablo.pablos-streaming.duckdns.org/about) ·
 [LinkedIn](https://www.linkedin.com/in/pab-dom-bal/) ·
+[About](https://pablo.pablos-streaming.duckdns.org/about) ·
 [Contact](https://pablo.pablos-streaming.duckdns.org/contact) ·
 [Open source](https://hackage.haskell.org/package/FSM)
 
