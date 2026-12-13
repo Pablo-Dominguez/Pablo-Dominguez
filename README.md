@@ -4,7 +4,6 @@
 
 [LinkedIn](https://www.linkedin.com/in/pab-dom-bal/) ·
 [About](https://pablodb.is-a.dev/about) ·
-[Contact](https://pablodb.is-a.dev/contact) ·
 [Open source](https://hackage.haskell.org/package/FSM)
 
 I build the part of an AI system that keeps working after the demo: pipelines on Azure
