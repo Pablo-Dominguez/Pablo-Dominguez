@@ -3,8 +3,8 @@
 **AI & data engineer with a mathematician's background.** Granada, Spain.
 
 [LinkedIn](https://www.linkedin.com/in/pab-dom-bal/) ·
-[About](https://pablo.pablos-streaming.duckdns.org/about) ·
-[Contact](https://pablo.pablos-streaming.duckdns.org/contact) ·
+[About](https://pablodb.is-a.dev/about) ·
+[Contact](https://pablodb.is-a.dev/contact) ·
 [Open source](https://hackage.haskell.org/package/FSM)
 
 I build the part of an AI system that keeps working after the demo: pipelines on Azure
@@ -76,7 +76,7 @@ the wrong thing.
 ---
 
 Open to senior AI & data engineering roles, and to conversations about a platform that is not
-behaving — [the contact page](https://pablo.pablos-streaming.duckdns.org/contact) is the
+behaving — [the contact page](https://pablodb.is-a.dev/contact) is the
 fastest route. The longer version of all of this, with write-ups, is on
-[pablo.pablos-streaming.duckdns.org](https://pablo.pablos-streaming.duckdns.org).
+[https://pablodb.is-a.dev](https://pablodb.is-a.dev).
 
