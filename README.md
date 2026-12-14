@@ -2,7 +2,7 @@
 
 **AI & data engineer with a mathematician's background.** Granada, Spain.
 
-[LinkedIn](https://www.linkedin.com/in/pab-dom-bal/) ·
+[LinkedIn](https://www.linkedin.com/in/-pablodb/) ·
 [About](https://pablodb.is-a.dev/about) ·
 [Open source](https://hackage.haskell.org/package/FSM)
 
